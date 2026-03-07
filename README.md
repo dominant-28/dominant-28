@@ -17,7 +17,8 @@ I’m particularly passionate about Software Development and System Design, and 
 - [sohamkale2828@gmail.com](mailto:sohamkale2828@gmail.com)  
 - [LinkedIn](https://www.linkedin.com/in/soham-kale-850254287)  
 - [GitHub](https://github.com/dominant-28)  
-![Profile view counter on GitHub](https://komarev.com)
+## Views
+![](https://komarev.com/ghpvc/?username=dominant-28)
 
 ---
 
