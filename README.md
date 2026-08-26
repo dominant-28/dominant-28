@@ -21,8 +21,8 @@
 
 |                                                                                                                   |                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **System Design**<br>`RBAC` · `Maker-Checker` · `Optimistic Locking` · `Atomic Transactions` · `API Architecture` | **Backend & APIs**<br>`FastAPI` · `Node.js` · `Express` · `Flask` · `REST APIs` · `WebSockets` · `Message Queues` |
-| **Security & Identity**<br>`OIDC` · `JWT` · `Cookie Sessions` · `API Keys` · `RBAC`                               | **Data & Distributed Systems**<br>`MySQL` · `MongoDB` · `OracleDB` · `Redis` · `SQL` · `Query Optimization`       |
+| **System Design**<br>`RBAC` · `Optimistic Locking` · `Atomic Transactions` · `API Architecture` | **Backend & APIs**<br>`FastAPI` · `Node.js` · `Express` · `Flask` · `REST APIs` · `WebSockets` · `Message Queues` |
+| **Security & Identity**<br>`OIDC` · `JWT` · `Cookie Sessions` · `API Keys` · `RBAC`                               | **Data & Distributed Systems**<br>`MySQL` · `MongoDB` · `OracleDB` · `Redis` · `SQL`       |
 | **Cloud & Deployment**<br>`Docker` · `OpenShift` · `Oracle Cloud Infrastructure` · `AWS (Beginner)` · `Postman`   | **AI / ML**<br>`PyTorch` · `Deep Learning` · `Computer Vision` · `NLP` · `Speech / Voice` · `CUDA`                |
 
 ------------------------------------------------------------------------
@@ -49,10 +49,6 @@
 **Research Intern — IvLabs, Nagpur** · `May 2024 – Oct 2024`  
 `PyTorch` · `Computer Vision` · `NLP` · `Voice Classification` ·
 `Deep Learning`
-
-**Core Member — IvLabs, AI & Robotics Lab, VNIT** ·
-`Oct 2024 – Present`  
-`AI/ML` · `Robotics` · `Computer Science` · `Emerging AI Technologies`
 
 ------------------------------------------------------------------------
 
@@ -84,19 +80,13 @@ AI / ML**
 
 <br><br>
 
-**B.Tech — Electronics & Communication Engineering · VNIT Nagpur ·
-8.99/10**
+**B.Tech —  VNIT Nagpur**
 
 </div>
 
 ------------------------------------------------------------------------
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dominant-28&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dominant-28&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top languages">
-
-<br>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=dominant-28&hide_border=true&theme=transparent" alt="GitHub streak">
 
