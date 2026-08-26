@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="245" viewBox="0 0 1100 245">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d1117"/>
+    <stop offset="1" stop-color="#161b22"/>
+  </linearGradient>
+  <style>
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .title{font-size:42px;font-weight:700;fill:#f0f6fc}
+    .sub{font-size:18px;fill:#c9d1d9}
+    .tiny{font-size:13px;fill:#8b949e}
+  </style>
+</defs>
+<rect width="1100" height="245" rx="18" fill="url(#g)"/>
+<path d="M0 210 L250 75 L470 180 L700 45 L1100 205" fill="none" stroke="#f0f6fc" stroke-width="2" opacity=".16"/>
+<circle cx="82" cy="54" r="7" fill="#f0f6fc"/>
+<circle cx="106" cy="54" r="7" fill="#8b949e"/>
+<circle cx="130" cy="54" r="7" fill="#484f58"/>
+<text x="70" y="120" class="m title">SOHAM KALE</text>
+<text x="72" y="153" class="m sub">Software Engineer · Backend · System Design · AI / ML</text>
+<text x="72" y="187" class="m tiny">VNIT Nagpur · ECE · building production systems and intelligent systems</text>
+<text x="920" y="54" class="m tiny">/profile</text>
+</svg>
