@@ -21,7 +21,7 @@
 
 |                                                                                                                   |                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **System Design**<br>`RBAC` · `Optimistic Locking` · `Atomic Transactions` · `API Architecture` | **Backend & APIs**<br>`FastAPI` · `Node.js` · `Express` · `Flask` · `REST APIs` · `WebSockets` · `Message Queues` |
+| **System Design**<br>`API Design` · `RBAC` · `Concurrency Control` · `Transactions` · `Caching` · `Database Design` · `Event-Driven Architecture` · `Distributed Systems` · `Scalability` . `Microservices` . `Rate Limiting` . `Load Balancing` | **Backend & APIs**<br>`FastAPI` · `Node.js` · `Express` · `Flask` · `REST APIs` · `WebSockets` · `Message Queues` |
 | **Security & Identity**<br>`OIDC` · `JWT` · `Cookie Sessions` · `API Keys` · `RBAC`                               | **Data & Distributed Systems**<br>`MySQL` · `MongoDB` · `OracleDB` · `Redis` · `SQL`       |
 | **Cloud & Deployment**<br>`Docker` · `OpenShift` · `Oracle Cloud Infrastructure` · `AWS (Beginner)` · `Postman`   | **AI / ML**<br>`PyTorch` · `Deep Learning` · `Computer Vision` · `NLP` · `Speech / Voice` · `CUDA`                |
 
