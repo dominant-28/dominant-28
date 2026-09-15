@@ -84,10 +84,4 @@ AI / ML**
 
 </div>
 
-------------------------------------------------------------------------
 
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=dominant-28&hide_border=true&theme=transparent" alt="GitHub streak">
-
-</div>
